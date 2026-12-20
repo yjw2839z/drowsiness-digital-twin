@@ -1,0 +1,3 @@
+mcpi
+requests
+paho-mqtt
